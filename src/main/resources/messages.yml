@@ -1,0 +1,24 @@
+# 所有值均为 MiniMessage 字符串；可使用 <#RRGGBB>、<bold>、多色 <gradient:颜色:颜色>。
+# 格式标签必须成对闭合；空字符串表示不显示该条文本。不要使用旧式 & 颜色码。
+# prefix：命令回复前缀；取值为任意有效 MiniMessage 字符串。
+prefix: '<gradient:#42D3FF:#A875FF>CloudHidePlayers</gradient> <dark_gray>»</dark_gray> '
+# no-permission：缺少管理权限时的提示；取值同上。
+no-permission: '<red>你没有使用此指令的权限。</red>'
+# unsupported-sender：指令方块等不支持的发送者提示；取值同上。
+unsupported-sender: '<red>请使用玩家、服务端控制台或远程控制台执行。</red>'
+# help：参数不完整或未知时的帮助；取值为任意有效 MiniMessage 字符串。
+help: '<gray>用法：/hideplayers <white>reload</white>（重载）或 <white>status</white>（状态）</gray>'
+# status：状态提示；{state} 是唯一占位符，替换为下面的状态文本。
+status: '<gray>服务器列表人数隐藏：{state}</gray>'
+# state-enabled：开启时的状态名称；取值为任意有效 MiniMessage 字符串。
+state-enabled: '<green>已开启（人数显示 ???）</green>'
+# state-disabled：关闭时的状态名称；取值同上。
+state-disabled: '<yellow>已关闭</yellow>'
+# reload-start：开始异步读取配置的提示；取值同上。
+reload-start: '<gray>正在重载配置……</gray>'
+# reload-success：配置完整校验并生效后的提示；取值同上。
+reload-success: '<green>配置已重载，刷新服务器列表即可查看效果。</green>'
+# reload-failed：配置格式、类型、必要消息或 MiniMessage 标签错误的提示；取值同上。
+reload-failed: '<red>重载失败，请检查 config.yml 和 messages.yml；上次有效配置仍然生效。</red>'
+# reload-busy：已有重载任务运行时的提示；取值同上。
+reload-busy: '<yellow>配置正在重载，请稍后再试。</yellow>'
