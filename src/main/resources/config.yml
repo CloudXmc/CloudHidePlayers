@@ -1,0 +1,6 @@
+# CloudHidePlayers 主配置，开发者 xWtree，组织 CloudXmc。
+# enabled：是否在服务器列表状态查询中隐藏整段玩家信息。
+# 取值：true（开启，原版客户端人数显示 ???）/ false（关闭，沿用其他插件或核心的响应）。
+# 不修改 MOTD 文字、真实在线人数、进服人数限制或游戏内 Tab 列表。
+# 修改后执行 /hideplayers reload；配置格式错误时保留上次有效配置。
+enabled: true

@@ -1,0 +1,38 @@
+# 插件名称：固定标识，不建议修改。
+name: CloudHidePlayers
+# 插件版本：构建时从 gradle.properties 的 pluginVersion 写入。
+version: '${version}'
+# 主类：完整 Java 类名，固定值。
+main: com.cloudxmc.hideplayers.CloudHidePlayersPlugin
+# Bukkit API 版本：基准 Folia/Paper 26.3。
+api-version: '26.3'
+# Folia 加载声明：true 仅允许加载，不能作为线程安全证明。
+folia-supported: true
+# 开发者：项目维护者名单。
+authors: [xWtree]
+# 组织主页：有效 HTTPS 地址。
+website: https://github.com/CloudXmc
+# 插件说明：普通文本。
+description: 隐藏服务器列表在线人数、人数上限与悬浮玩家名单。
+# 硬依赖：空列表，本插件无需任何额外前置插件。
+depend: []
+# 软依赖：可选插件名称；当前版本预留加载顺序，不注册功能钩子。
+softdepend: [Vault, PlaceholderAPI]
+# 指令声明：子命令由独立执行类和补全类处理。
+commands:
+  # 主指令：玩家、控制台、远程控制台可用。
+  hideplayers:
+    # 指令说明：普通文本。
+    description: 重载人数隐藏配置或查看状态
+    # 使用方式：reload 重载，status 查询状态。
+    usage: /hideplayers [reload|status]
+    # 别名：字符串列表。
+    aliases: [chp]
+# 权限节点声明。
+permissions:
+  # 管理权限：可执行所有管理指令。
+  cloudhideplayers.admin:
+    # 权限说明：普通文本。
+    description: 允许重载和查看人数隐藏状态
+    # 默认授权：op，仅管理员默认拥有；可由权限插件另行分配。
+    default: op
