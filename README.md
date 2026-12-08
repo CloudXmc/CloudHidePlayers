@@ -1,4 +1,23 @@
-# CloudHidePlayers
+<p align="center">
+  <img src=".github/assets/cloudxmc.png" width="112" alt="CloudXmc">
+</p>
+
+<h1 align="center">CloudHidePlayers</h1>
+
+<p align="center"><strong>隐藏服务器列表人数与悬浮玩家名单的服务端插件。</strong></p>
+
+<p align="center">
+  <img src=".github/assets/cloudxmc-project.svg" alt="服务端插件">
+  <img src=".github/assets/cloudxmc-status.svg" alt="源码迁移">
+</p>
+
+<p align="center">
+  <a href="https://github.com/CloudXmc">组织首页</a> ·
+  <a href="docs/organization/MIGRATION.md">来源与整理记录</a> ·
+  <a href="docs/organization/CONTRIBUTING.zh-CN.md">参与贡献</a>
+</p>
+
+---
 
 开发者：xWtree ｜ 组织：[CloudXmc](https://github.com/CloudXmc)
 
